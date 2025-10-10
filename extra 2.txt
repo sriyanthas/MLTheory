@@ -1,4 +1,6 @@
 
+
+
 A dedicated and enthusiastic person with a strong team focus and the ability to perform effectively under pressure to achieve both organizational and personal goals.
 
 Started as an Analyst Programmer, developing finance, payroll, and ERP applications for the hotels and healthcare sectors using VB6, VB.NET, SQL Server and Crystal reports as a reporting tool. 
@@ -21,13 +23,22 @@ which help me to skill up myself hugely. the tools I used in this project. SQL s
 ,ASP.net for the portal and power pivots for self service BI.
  
 After serving five years, I joined a large organization to work with enterprise-scale datasets, with intension of applying and expanding my leadership and technical expertise in a more complex data environment.
-Where we managed 6 SQL ETL and One Oracle. That gave me a good exposure to handle large environment with modern DevOp's practices with proper PROD, UAT and DEV environment and following proper release mechanism.
+Where I managed 6 SQL ETL and One Oracle. That gave me a good exposure to handle large environment with modern DevOp's practices with proper PROD, UAT and DEV environment and following true release managment processors.
 
 The tools included, Linux environment, Cognos TM1, Cognos framework manager for data modelling, Oracle PL-SQL, materialised views, bash scripts. JIRA, perforce. code collaborator and MS build for release management.
 
+In my current role at Craigs Investment Partners, as a Data Engineer, I'm working on Azure Synapse-based data platform, 
+which Extract data from multiple source systems into Azure Data Factory, Data Lake, and Databricks. 
 
+I mainly involving with development task,
+			Data Pipeline and SSIS packages,			 	
+			T-SQL stored procedures, 
+			Power BI dashboards 
+			SSRS Report 
+			Maintanance Tabular model
+			Supporting to BAU task
    
-
+-------------------------------------------------------------------------------------------------
 
 
 So, I believe my experience and skills make me a strong candidate for this role. I can build a robust reporting framework to gather data from multiple stand-alone sources into a unified reporting data store. This will help develop dashboards, reports, and visualizations using tools like Power BI, enabling data-driven decision-making to solve business challenges. Additionally, I will maintain a high-quality, clean data set to ensure all stakeholders are engaged and informed.
@@ -123,5 +134,4 @@ I have strong proficiency in both SQL and Python, which I’ve applied extensive
 With SQL, I’ve developed high-performance stored procedures and functions, optimized queries using execution plans and DMVs, and built a modular ETL framework using SQL-based logic. I’ve designed and processed fact and dimension tables through a centralized SSIS master package, covering the full ETL lifecycle. Additionally, I implemented a row-level access control framework to enforce data governance and secure sensitive data.
 
 In Python, I’ve built API-driven data extraction workflows and performed exploratory data analysis using libraries such as pandas, numpy, and matplotlib. I’ve contributed to machine learning proof-of-concepts and leveraged Azure Synapse Notebooks with PySpark to support predictive analytics and experimentation in cloud-based environments.
-
 
